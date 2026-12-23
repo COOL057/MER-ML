@@ -1,0 +1,11 @@
+target,model_type,input_dim,remove_low_info,custom_base_features,custom_interaction_features,output_name,optimization_r2,final_r2,final_std,final_iterations,avg_best_iteration,n_trials,early_stopped
+Ak,optimized_catboost_v4_FE_dynamic,15,FALSE,TRUE,TRUE,EXP_3_Stability_Ak,0.783851461,0.74127117,0.019782104,351,293,400,FALSE
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,,,,,,,,,,,,,
+,, ,,,,,,,,,,,
